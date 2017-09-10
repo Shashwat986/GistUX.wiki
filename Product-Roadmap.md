@@ -1,7 +1,7 @@
 ### Critical:
 
 * Move dropdown, because not everything can be dragged and dropped
-* Introduction text
+* ~~Introduction text~~
 * ~~See what happens when I add a Secret Gist hash to the config file with the no-privys key.~~
 
 ### Important:
