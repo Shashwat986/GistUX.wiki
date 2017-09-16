@@ -13,7 +13,7 @@
 
 ### Nice To Have:
 
-* New folder creation, auto-focus on rename
+* ~~New folder creation, auto-focus on create~~
 * Neater UX while `bundle.js` is downloading
 * Work on breadcrumb positioning too
 * Embed Gists so that the user isn't taken away from the interface
