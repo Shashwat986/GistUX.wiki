@@ -7,6 +7,7 @@
 ### Important:
 
 * Drag and drop folders
+* Select multiple files
 * Delete Folders
 * Filters
 * Donate button
