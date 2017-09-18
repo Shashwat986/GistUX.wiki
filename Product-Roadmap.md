@@ -7,6 +7,7 @@
 ### Important:
 
 * Drag and drop folders
+* Delete Folders
 * Filters
 * Donate button
 * Breadcrumb has current folder selectable. Looks bad.
