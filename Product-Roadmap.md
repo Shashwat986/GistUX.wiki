@@ -11,6 +11,7 @@
 * Filters
 * Donate button
 * Breadcrumb has current folder selectable. Looks bad.
+* [OAuth Flow](https://developer.github.com/apps/building-integrations/setting-up-and-registering-oauth-apps/about-authorization-options-for-oauth-apps/)
 
 ### Nice To Have:
 
