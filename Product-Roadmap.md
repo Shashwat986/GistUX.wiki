@@ -6,7 +6,7 @@
 
 ### Important:
 
-* Drag and drop folders
+* ~~Drag and drop folders~~
 * Select multiple files
 * Delete Folders
 * Filters
