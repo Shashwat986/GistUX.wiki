@@ -10,7 +10,7 @@
 * Select multiple files
 * Delete Folders
 * Filters
-* Donate button
+* ~~Donate button~~ (BTC done)
 * Breadcrumb has current folder selectable. Looks bad.
 * [OAuth Flow](https://developer.github.com/apps/building-integrations/setting-up-and-registering-oauth-apps/about-authorization-options-for-oauth-apps/)
 
