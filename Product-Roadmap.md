@@ -10,6 +10,12 @@
 * Select multiple files
 * Delete Folders
 * Filters
+  - Filetype
+  - File Name/Description
+  - Secret/Public
+* Search
+  - v1: iFrame with GitHub search
+  - v2: Parse all content of all files. Too slow?
 * ~~Donate button~~ (BTC done)
 * Breadcrumb has current folder selectable. Looks bad.
 * [OAuth Flow](https://developer.github.com/apps/building-integrations/setting-up-and-registering-oauth-apps/about-authorization-options-for-oauth-apps/)
