@@ -14,7 +14,7 @@
   - File Name/Description
   - Secret/Public
 * Search
-  - v1: iFrame with GitHub search
+  - v1: iFrame with GitHub search - Not Doable. Framebuster
   - v2: Parse all content of all files. Too slow?
 * ~~Donate button~~ (BTC done)
 * Breadcrumb has current folder selectable. Looks bad.
