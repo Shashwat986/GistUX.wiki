@@ -3,12 +3,12 @@
 * ~~Move dropdown, because not everything can be dragged and dropped~~
 * ~~Introduction text~~
 * ~~See what happens when I add a Secret Gist hash to the config file with the no-privys key.~~
+* Dropping folder into itself deletes it. Fix, and create delete folder functionality
 
 ### Important:
 
 * ~~Drag and drop folders~~
 * Select multiple files
-* Delete Folders
 * Filters
   - Filetype
   - File Name/Description
