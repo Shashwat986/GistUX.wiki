@@ -3,22 +3,22 @@
 * ~~Move dropdown, because not everything can be dragged and dropped~~
 * ~~Introduction text~~
 * ~~See what happens when I add a Secret Gist hash to the config file with the no-privys key.~~
-* Dropping folder into itself deletes it. Fix, and create delete folder functionality
+* ~~Dropping folder into itself deletes it. Fix, and create delete folder functionality~~
 
 ### Important:
 
 * ~~Drag and drop folders~~
 * Select multiple files
 * Filters
-  - Filetype
+  - ~~Filetype~~ - Shows all extensions, not just of that folder. Fix
   - File Name/Description
-  - Secret/Public
+  - ~~Secret/Public~~
 * Search
   - v1: iFrame with GitHub search - Not Doable. Framebuster
   - v2: Parse all content of all files. Too slow?
 * ~~Donate button~~ (BTC done)
 * Breadcrumb has current folder selectable. Looks bad.
-* [OAuth Flow](https://developer.github.com/apps/building-integrations/setting-up-and-registering-oauth-apps/about-authorization-options-for-oauth-apps/)
+* ~~[OAuth Flow](https://developer.github.com/apps/building-integrations/setting-up-and-registering-oauth-apps/about-authorization-options-for-oauth-apps/)~~ - Not doable client-side
 
 ### Nice To Have:
 
