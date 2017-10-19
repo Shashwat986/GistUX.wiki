@@ -26,3 +26,4 @@
 * Neater UX while `bundle.js` is downloading
 * ~~Work on breadcrumb positioning too~~
 * Embed Gists so that the user isn't taken away from the interface - Hard to do with <script> tag embedding disallowed by Vue
+* Download entire folder as list of URLs / CSV?
