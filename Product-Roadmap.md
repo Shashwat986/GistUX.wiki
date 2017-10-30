@@ -8,9 +8,11 @@
 ### Important:
 
 * ~~Drag and drop folders~~
+* Export/import JSONs as folders
+  - As a fun side-effect of the code, JSONs of anyone's secret repos can be added. great to share folders across GistUX
 * Select multiple files
 * Filters
-  - ~~Filetype~~ - Shows all extensions, not just of that folder. Fix
+  - ~~Filetype~~
   - File Name/Description
   - ~~Secret/Public~~
 * Search
